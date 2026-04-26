@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Creative Developer Portfolio">
+    <title>Portfolio | Izan Shaikh</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="#" class="logo brand-logo">
+            <img src="assets/Logo.png" alt="Logo" class="nav-logo-img">
+            <div class="logo-text">Izan's Port<span>folio.</span></div>
+        </a>
+        <div class="nav-links">
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <button class="mobile-menu-btn" aria-label="Toggle menu">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M3 12H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M3 6H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M3 18H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+        </button>
+    </nav>
+
+    <main>
+        <section id="hero" class="hero section">
+            <div class="hero-content hidden">
+                <p class="greeting">Hi, I'm </p>
+                <h1 class="gradient-text">Izan Shaikh</h1>
+                <p class="subtitle">A passionate <strong style="color:#f5f5f5">Front-end Developer</strong> crafting clean, performant, and visually compelling web experiences. I turn ideas into pixel-perfect reality.
+</p>
+                <div class="cta-buttons">
+                    <a href="assets/IS-resume.pdf" class="btn primary-btn">Download CV</a>
+                    <a href="#contact" class="btn secondary-btn">Contact Me</a>
+                    <a href="https://www.linkedin.com/in/izan-shaikh/" class="btn secondary-btn"> Linked In </a>
+                    <a href="https://www.instagram.com/izan_02_?utm_source=qr&igsh=MTNrYnRsZW96Y3loaQ==" class="btn secondary-btn">Instagram</a>
+
+                </div>
+            </div>
+            <div class="hero-graphic hidden">
+                <div class="orb orb-1"></div>
+                <div class="orb orb-2"></div>
+                <div class="profile-picture-container">
+                    <img src="assets/Izan-profile-pic.jpeg" alt="Profile Picture" class="profile-image">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about section hidden">
+            <h2 class="section-title">About <span>Me</span></h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Hey, I’m <strong style="color:#f5f5f5">Izan Shaikh,</strong> a B.Tech Computer Science student and passionate UI/UX Developer currently in my second year.</p><br> 
+                    <p>I specialize in building responsive and user-focused web experiences using <span style="color:#f5f5f5">HTML, CSS, Bootstrap, JavaScript, Angular, and Python.</span> With hands on experience working on live projects like <span style="color:#f5f5f5"> GMC Akola, GMC Jalgaon, GMC Jalna, GMC Hingoli, GMC Dhule, Podar Foundation, ACU-Trans (USA), Nasik Kumbh Mela website, and K2 Computer Institute,</span><br>
+                     I’ve developed strong practical knowledge of real world development and website optimization. I enjoy transforming ideas into clean, modern, and intuitive interfaces using tools like  <span style="color:#f5f5f5">Figma, Canva, Photoshop, VS Code, Antigravity , and GitHub</span>.<br>
+                     My strengths lie in problem solving, UI/UX thinking, and creating fully responsive designs that deliver smooth user experiences across devices. As an aspiring Frontend Developer, I’m continuously learning, improving, and exploring new technologies to build impactful digital solutions.<br>
+                    I love collaborating, taking on challenges, and creating meaningful web experiences. Let’s connect and build something amazing together!</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="skills" class="skills section hidden">
+            <h2 class="section-title">My <span>Skills</span></h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">&lt;/&gt;</div>
+                    <h3>Frontend</h3>
+                    <p>HTML 5, CSS, Javascript ES6, Bootstrap 5 Angular </p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">&#123; &#125;</div>
+                    <h3>Backend</h3>
+                    <p>Node.js, Python</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🎨</div>
+                    <h3>Design</h3>
+                    <p>Figma, UI/UX Principles, Canva , Photoshop</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">⚙️</div>
+                    <h3>Tools</h3>
+                    <p>Git & GitHub , VS Code , Antigravity, Claude AI , Gemini , ChatGPT </p>
+                </div>
+            </div>
+        </section>
+        
+       
+        
+      <section id="contact" class="contact section hidden">
+    <h2 class="section-title">Get in <span>Touch</span></h2>
+
+    <div class="contact-container">
+        <form id="contact-form" class="contact-form">
+
+            <div class="form-group">
+                <input type="text" id="name" name="user_name" placeholder="Your Name" required>
+            </div>
+
+            <div class="form-group">
+                <input type="email" id="email" name="user_email" placeholder="Your Email" required>
+            </div>
+
+            <div class="form-group">
+                <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+            </div>
+
+            <div id="form-status" class="form-status hidden-status"></div>
+
+            <button type="submit" id="submit-btn" class="btn primary-btn submit-btn">
+                <span class="btn-text">Send Message</span>
+                <div class="spinner hidden-spinner"></div>
+            </button>
+
+        </form>
+    </div>
+</section>
+    </main>
+    
+   <footer>
+  <div class="footer-brand">
+      <img src="assets/Logo.png" alt="Logo" class="footer-logo-img">
+  </div>
+  <div>Designed &amp; built by Izan Shaikh &mdash; 2026</div>
+  <div>Jalgaon, Maharashtra</div>
+</footer>
+
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
